@@ -14,7 +14,7 @@ Use `cuBitCrack.exe` for CUDA devices and `clBitCrack.exe` for OpenCL devices.
 
 **Note for Intel users:**
 
-There is bug in Intel's OpenCL implementation which affects BitCrack. Details here: https://github.com/brichard19/BitCrack/issues/123
+There is bug in Intel's OpenCL implementation which affects BitCrack. Details here:  https://github.com/elciomsantos/BitCrack-btc.git
 
 
 ```
@@ -174,12 +174,12 @@ make BUILD_CUDA=1 BUILD_OPENCL=1
 
 If you find this project useful and would like to support it, consider making a donation. Your support is greatly appreciated!
 
-**BTC**: `1LqJ9cHPKxPXDRia4tteTJdLXnisnfHsof`
+**BTC**: ``
 
-**LTC**: `LfwqkJY7YDYQWqgR26cg2T1F38YyojD67J`
+**LTC**: ``
 
-**ETH**: `0xd28082CD48E1B279425346E8f6C651C45A9023c5`
+**ETH**: ``
 
 ### Contact
 
-Send any questions or comments to bitcrack.project@gmail.com
+Send any questions or comments to my
